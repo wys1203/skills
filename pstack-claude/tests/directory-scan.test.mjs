@@ -20,7 +20,6 @@ const VERIFIED = [
   "skills/poteto-mode/scripts/check-playbooks.mjs",
   "skills/poteto-mode/scripts/codex-session-effort.mjs",
   "skills/poteto-mode/scripts/watch-pr/policy.ts",
-  "skills/poteto-mode/scripts/watch-pr/shipping.test.ts",
   "skills/poteto-mode/scripts/watch-pr/types.ts",
   "skills/poteto-mode/scripts/worktree-audit.mjs",
   "skills/reflect/scripts/claude-project-dir.mjs",
@@ -33,10 +32,6 @@ const VERIFIED = [
   "skills/statechart/scripts/passes/label.ts",
   "skills/statechart/scripts/passes/regions.ts",
   "skills/statechart/scripts/run.ts",
-  "skills/statechart/scripts/test/chart.test.ts",
-  "skills/statechart/scripts/test/cli.test.ts",
-  "skills/statechart/scripts/test/config-fuzz.test.ts",
-  "skills/statechart/scripts/test/corpus.test.ts",
 ];
 
 // A spread of the whole environment, a parameter or variable that defaults to
