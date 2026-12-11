@@ -1,0 +1,391 @@
+[
+  {
+    "scan_id": "7ec2a7fa-cee8-445d-ac6b-e193f2ad3152",
+    "skill_name": "poteto-mode",
+    "is_safe": false,
+    "max_severity": "CRITICAL",
+    "findings_count": 14,
+    "scan_duration_seconds": 10.239515542984009,
+    "timestamp": "2026-12-10T09:17:39.088390+00:00",
+    "llm_usage": {
+      "input_tokens": 63438,
+      "output_tokens": 819,
+      "total_tokens": 64257
+    },
+    "skill_path": "plugins/pstack/skills/poteto-mode",
+    "scan_status": "scanned",
+    "findings": [
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_b25e2fc371",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/bootstrap.ts",
+        "line_number": 72,
+        "snippet": "const result = Bun.spawnSync(",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_e66c47c62f",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/cloud-reader.test.ts",
+        "line_number": 119,
+        "snippet": "const result = spawnSync(",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_257bad70ba",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/fresh-install.test.ts",
+        "line_number": 58,
+        "snippet": "const result = spawnSync(",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_2103f94897",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/github.port.test.ts",
+        "line_number": 622,
+        "snippet": "const child = spawnSync(process.execPath, [\"-e\", program], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 3,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_3a693858e4",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/github.port.test.ts",
+        "line_number": 1240,
+        "snippet": "const child = spawnSync(process.execPath, [\"-e\", program], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 3,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_7fdcf2ea62",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/github.test.ts",
+        "line_number": 473,
+        "snippet": "const child = spawnSync(process.execPath, [\"-e\", program], { encoding: \"utf8\", timeout: 2000 });",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 3,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_195e8c1438",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/github.test.ts",
+        "line_number": 492,
+        "snippet": "const child = spawnSync(process.execPath, [\"-e\", program], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 3,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_9126db72dc",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/replay.port.test.ts",
+        "line_number": 244,
+        "snippet": "const result = spawnSync(join(bin, \"gh\"), [\"pr\", \"merge\", \"1\"], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_87d19603b8",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/replay/gh.ts",
+        "line_number": 119,
+        "snippet": "const result = spawnSync(gh, [...args], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_313f1e2d1a",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/replay/harness.ts",
+        "line_number": 148,
+        "snippet": "const result = spawnSync(",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 2,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_ce969ba3d3",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/replay/record.ts",
+        "line_number": 140,
+        "snippet": "const result = spawnSync(gh, [...args], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 2,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_3b38085728",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/shipping-cli.test.ts",
+        "line_number": 59,
+        "snippet": "const result = spawnSync(process.execPath, [entry, ...args], {",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_bac04b8d7d",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/transport.test.ts",
+        "line_number": 252,
+        "snippet": "const result = spawnSync(",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "same_path_other_rule_ids": [
+            "LLM_CONTEXT_BUDGET_EXCEEDED"
+          ],
+          "same_path_unique_rule_count": 2,
+          "same_path_findings_count": 2,
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      },
+      {
+        "id": "COMMAND_INJECTION_JS_CHILD_PROCESS_07b2196374",
+        "rule_id": "COMMAND_INJECTION_JS_CHILD_PROCESS",
+        "category": "command_injection",
+        "severity": "CRITICAL",
+        "title": "Node.js child_process module usage for shell command execution",
+        "description": "Pattern detected: spawnSync(",
+        "file_path": "scripts/watch-pr/wrapper.test.ts",
+        "line_number": 19,
+        "snippet": "const result = spawnSync(",
+        "remediation": "Avoid child_process. If required, use execFile with explicit arguments instead of exec with shell strings",
+        "analyzer": "static",
+        "metadata": {
+          "matched_pattern": "\\bspawnSync\\s*\\(",
+          "matched_text": "spawnSync(",
+          "aitech": "AITech-9.1",
+          "aitech_name": "Model or Agentic System Manipulation",
+          "scanner_category": "INJECTION ATTACK",
+          "scan_policy_name": "default",
+          "scan_policy_version": "1.0",
+          "scan_policy_preset_base": "balanced",
+          "scan_policy_fingerprint_sha256": "dbe3b11836176907155fee32292095453c51041bc2c731cafdfb30e98d32c768"
+        }
+      }
+    ]
+  }
+]
